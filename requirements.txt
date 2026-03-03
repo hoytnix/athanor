@@ -1,0 +1,13 @@
+# Athanor: Sovereign AI Orchestrator
+click
+google-genai
+rich
+textual
+watchdog
+pathspec
+gitpython
+PyYAML
+pydantic
+
+# The engine protocol
+-e ../patchiest
