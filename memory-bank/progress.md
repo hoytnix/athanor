@@ -1,7 +1,17 @@
 # progress.md
 
 **Current Status**
-* **What Works:** Auto-focusing prompt on TUI start; native gitignore respect during agent file traversal via `pathspec` library; Real-time tool action logging within the left column; Core package renamed to `athanor` with full CLI and TUI alignment; standard nested package structure implemented; global CLI command `athanor` available via `~/.local/bin`; Full-screen adaptive TUI layout completely rebuilt using `textual` for proper input handling; Interactive prompt visibility fixed and moved to the Prompt panel; Native `patchiest.py` AST engine; Token and Financial cost calculation logic; Protocol-enforced agentic loop.
+* **What Works:** 
+    * React-TS SPA in `/www` with Vite and `pnpm`.
+    * PWA configuration via `vite-plugin-pwa`.
+    * Alchemical theme (Gold/Black) with enhanced complex SVG transmutation circle logo.
+    * Marketing copy: 46x faster and 98% cheaper.
+    * GitHub repository link (`https://github.com/hoytnix/athanor`) integrated as the primary action.
+    * AGPL-V3 license information in footer.
+    * Netlify deployment configuration (`netlify.toml`).
+    * Core package `athanor` refactored from Python to a natively compiled Rust Cargo application to reduce overhead and latency.
+    * Full-screen adaptive TUI layout completely rebuilt using `ratatui` and `crossterm` while maintaining identical theme and layout to the legacy Python implementation.
+    * Real-time toll action logging and native file handling via Rust standard library logic.
 * **What's Left:**
     * Expand `patchiest.py` to handle complex Python type-hint injections.
     * Implement `git_commit` tool for agentic work saving.

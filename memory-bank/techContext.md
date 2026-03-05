@@ -1,8 +1,8 @@
 # techContext.md
 
 **The Stack**
-* **Runtime:** Python 3.14 (leveraging the new tail-call interpreter).
-* **AI Engine:** Gemini 3.1 Pro via `google-genai` (utilizing Advanced Tool Use / Custom Tools).
-* **TUI Framework:** `rich` for layout/live-updates and `questionary` for the interactive "Control Deck" input.
-* **Schema Enforcement:** `pydantic` and `TypeAdapter` for strict protocol validation and schema generation.
+* **Runtime:** Rust (Cargo) environment utilizing `tokio` for async execution.
+* **AI Engine:** Gemini 3.1 Pro via `reqwest` REST integrations (utilizing Advanced Tool Use / Custom Tools).
+* **TUI Framework:** `ratatui` for layout and `crossterm` for terminal event loop input capture.
+* **Schema Enforcement:** `serde` and `serde_json` for protocol validation and deserialization.
 * **Bundling/Transpilation:** `esbuild-py` for node-less, in-memory transmutation of TSX/TS to browser-ready JS.

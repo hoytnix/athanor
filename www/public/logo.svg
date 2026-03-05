@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#b83a14" />
+      <stop offset="45%" stop-color="#e67e22" />
+      <stop offset="75%" stop-color="#f6c453" />
+      <stop offset="100%" stop-color="#fff4be" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe9a1" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#f4d03f" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <!-- Bonfire logs -->
+  <line x1="34" y1="78" x2="52" y2="68" stroke="#8c4b1f" stroke-width="5" stroke-linecap="round"/>
+  <line x1="66" y1="78" x2="48" y2="68" stroke="#8c4b1f" stroke-width="5" stroke-linecap="round"/>
+  <line x1="40" y1="80" x2="60" y2="80" stroke="#6f3a16" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Bonfire flame -->
+  <path d="M50 88 C39 83 35 74 38 67 C41 61 46 57 48 50 C55 56 58 62 57 67 C61 64 64 60 65 55 C73 62 73 76 65 84 C61 88 56 90 50 88 Z" fill="url(#flame)"/>
+  <path d="M50 81 C45 78 43 72 45 67 C47 64 49 61 50 57 C55 61 56 66 55 70 C58 68 60 65 60 62 C64 67 64 74 60 79 C57 82 54 84 50 81 Z" fill="#fff7cf" opacity="0.92"/>
+
+  <!-- Tripod above bonfire -->
+  <line x1="33" y1="67" x2="67" y2="67" stroke="#f4d03f" stroke-width="3" stroke-linecap="round"/>
+  <line x1="37" y1="67" x2="42" y2="54" stroke="#f4d03f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="63" y1="67" x2="58" y2="54" stroke="#f4d03f" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Alembic body (cucurbit) -->
+  <circle cx="50" cy="49" r="14" fill="url(#glass)" stroke="#f4d03f" stroke-width="3"/>
+
+  <!-- Alembic head and neck -->
+  <ellipse cx="50" cy="33" rx="10" ry="6" fill="url(#glass)" stroke="#f4d03f" stroke-width="3"/>
+  <path d="M58 33 C68 33 74 35 78 40 C80 43 80 47 76 48 C72 49 69 46 68 43 C67 40 65 39 61 39" fill="none" stroke="#f4d03f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Distillate droplet -->
+  <path d="M75 55 C73 58 72 59 72 61 C72 63 73 64 75 64 C77 64 78 63 78 61 C78 59 77 58 75 55 Z" fill="#f4d03f"/>
+</svg>

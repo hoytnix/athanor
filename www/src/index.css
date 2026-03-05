@@ -1,0 +1,75 @@
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.4;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #f4d03f;
+  background-color: #0b0c10;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+a {
+  font-weight: 500;
+  color: #f4d03f;
+  text-decoration: underline;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #fff;
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(244, 208, 63, 0.4);
+  margin: 0.5rem 0;
+}
+
+button {
+  border-radius: 4px;
+  border: 1px solid #f4d03f;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: transparent;
+  color: #f4d03f;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background-color: #f4d03f;
+  color: #0b0c10;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto rgba(244, 208, 63, 0.5);
+}
